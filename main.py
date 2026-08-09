@@ -36,7 +36,7 @@ bot = commands.Bot(command_prefix="!", intents=intents)
 # ดึงข้อมูลจาก Environment Variables บน Render
 # (หากรันในคอมตัวเอง สามารถแก้ตัวเลข/ข้อความในอัญประกาศหลังคอมมาได้เลย)
 TAG = os.environ.get("BOT_TAG", "[MYTAG]")
-ROLE_ID = int(os.environ.get("ROLE_ID", "123456789012345678"))
+ROLE_ID = int(os.environ.get("ROLE_ID", "1535910520148856872"))
 TOKEN = os.environ.get("DISCORD_TOKEN", "YOUR_BOT_TOKEN_HERE")
 
 
